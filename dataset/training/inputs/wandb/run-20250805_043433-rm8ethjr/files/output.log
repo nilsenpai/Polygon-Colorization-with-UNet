@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\training.py", line 73, in <module>
+    for x, c, y in train_loader:
+                   ^^^^^^^^^^^^
+  File "C:\Users\souma\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\utils\data\dataloader.py", line 733, in __next__
+    data = self._next_data()
+  File "C:\Users\souma\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\utils\data\dataloader.py", line 789, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "C:\Users\souma\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\training.py", line 37, in __getitem__
+    input_img = Image.open(os.path.join(self.input_dir, entry["input"])).convert("RGB")
+                                                        ~~~~~^^^^^^^^^
+KeyError: 'input'

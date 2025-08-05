@@ -1,0 +1,28 @@
+{
+  "os": "Windows-11-10.0.26100-SP0",
+  "python": "CPython 3.13.3",
+  "startedAt": "2025-08-04T23:04:33.503838Z",
+  "program": "C:\\Users\\souma\\OneDrive\\Desktop\\Unet\\dataset\\training\\inputs\\training.py",
+  "codePath": "OneDrive\\Desktop\\Unet\\dataset\\training\\inputs\\training.py",
+  "codePathLocal": "training.py",
+  "git": {
+    "remote": "https://github.com/nilsenpai/my-portfolio.git",
+    "commit": "79c755d4acc90f0a10088c5fd935ba4039aec7dd"
+  },
+  "email": "copikidxd@gmail.com",
+  "root": "C:\\Users\\souma\\OneDrive\\Desktop\\Unet\\dataset\\training\\inputs",
+  "host": "NEEL",
+  "executable": "C:\\Users\\souma\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "235207127040",
+      "used": "230011748352"
+    }
+  },
+  "memory": {
+    "total": "8316030976"
+  },
+  "writerId": "eah5yloxuaok3zzxlzud6r9lk9fl97qv"
+}

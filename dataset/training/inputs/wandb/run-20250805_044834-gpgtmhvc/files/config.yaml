@@ -1,0 +1,52 @@
+_wandb:
+    value:
+        cli_version: 0.21.0
+        e:
+            s8n56c59ny8924afsuuqf838zil9vbvc:
+                codePath: OneDrive\Desktop\Unet\dataset\training\inputs\training.py
+                codePathLocal: training.py
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "235207127040"
+                        used: "231225131008"
+                email: copikidxd@gmail.com
+                executable: C:\Users\souma\AppData\Local\Programs\Python\Python313\python.exe
+                git:
+                    commit: 79c755d4acc90f0a10088c5fd935ba4039aec7dd
+                    remote: https://github.com/nilsenpai/my-portfolio.git
+                host: NEEL
+                memory:
+                    total: "8316030976"
+                os: Windows-11-10.0.26100-SP0
+                program: C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\training.py
+                python: CPython 3.13.3
+                root: C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs
+                startedAt: "2025-08-04T23:18:34.580781Z"
+                writerId: s8n56c59ny8924afsuuqf838zil9vbvc
+        m: []
+        python_version: 3.13.3
+        t:
+            "1":
+                - 1
+                - 41
+                - 105
+            "2":
+                - 1
+                - 41
+                - 105
+            "3":
+                - 13
+            "4": 3.13.3
+            "5": 0.21.0
+            "8":
+                - 3
+            "12": 0.21.0
+            "13": windows-amd64
+batch_size:
+    value: 16
+epochs:
+    value: 20
+lr:
+    value: 0.001

@@ -1,0 +1,23 @@
+2025-08-05 04:48:34,585 INFO    MainThread:26548 [wandb_setup.py:_flush():80] Current SDK version is 0.21.0
+2025-08-05 04:48:34,586 INFO    MainThread:26548 [wandb_setup.py:_flush():80] Configure stats pid to 26548
+2025-08-05 04:48:34,586 INFO    MainThread:26548 [wandb_setup.py:_flush():80] Loading settings from C:\Users\souma\.config\wandb\settings
+2025-08-05 04:48:34,586 INFO    MainThread:26548 [wandb_setup.py:_flush():80] Loading settings from C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\wandb\settings
+2025-08-05 04:48:34,586 INFO    MainThread:26548 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-08-05 04:48:34,586 INFO    MainThread:26548 [wandb_init.py:setup_run_log_directory():703] Logging user logs to C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\wandb\run-20250805_044834-gpgtmhvc\logs\debug.log
+2025-08-05 04:48:34,587 INFO    MainThread:26548 [wandb_init.py:setup_run_log_directory():704] Logging internal logs to C:\Users\souma\OneDrive\Desktop\Unet\dataset\training\inputs\wandb\run-20250805_044834-gpgtmhvc\logs\debug-internal.log
+2025-08-05 04:48:34,587 INFO    MainThread:26548 [wandb_init.py:init():830] calling init triggers
+2025-08-05 04:48:34,587 INFO    MainThread:26548 [wandb_init.py:init():835] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-08-05 04:48:34,587 INFO    MainThread:26548 [wandb_init.py:init():871] starting backend
+2025-08-05 04:48:35,831 INFO    MainThread:26548 [wandb_init.py:init():874] sending inform_init request
+2025-08-05 04:48:35,916 INFO    MainThread:26548 [wandb_init.py:init():882] backend started and connected
+2025-08-05 04:48:35,918 INFO    MainThread:26548 [wandb_init.py:init():953] updated telemetry
+2025-08-05 04:48:36,003 INFO    MainThread:26548 [wandb_init.py:init():977] communicating run to backend with 90.0 second timeout
+2025-08-05 04:48:37,914 INFO    MainThread:26548 [wandb_init.py:init():1029] starting run threads in backend
+2025-08-05 04:48:38,233 INFO    MainThread:26548 [wandb_run.py:_console_start():2458] atexit reg
+2025-08-05 04:48:38,233 INFO    MainThread:26548 [wandb_run.py:_redirect():2306] redirect: wrap_raw
+2025-08-05 04:48:38,234 INFO    MainThread:26548 [wandb_run.py:_redirect():2375] Wrapping output streams.
+2025-08-05 04:48:38,235 INFO    MainThread:26548 [wandb_run.py:_redirect():2398] Redirects installed.
+2025-08-05 04:48:38,240 INFO    MainThread:26548 [wandb_init.py:init():1075] run started, returning control to user process
+2025-08-05 04:48:38,241 INFO    MainThread:26548 [wandb_run.py:_config_callback():1363] config_cb None None {'epochs': 20, 'lr': 0.001, 'batch_size': 16}
+2025-08-05 04:51:03,394 INFO    MsgRouterThr:26548 [mailbox.py:close():129] [no run ID] Closing mailbox, abandoning 1 handles.
